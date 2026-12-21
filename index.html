@@ -3,22 +3,325 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Equanim — private mood journal</title>
-  <meta name="description" content="Equanim is a calm, private mood and wellbeing journal for Android. Your entries stay on your phone.">
+  <title>Equanim — Mood Journal & Medication Reminders for Android</title>
+  <meta name="description" content="Equanim is a calm, private mood journal for Android. Check in with one tap, get exact medication reminders, build small habits and share a clear PDF report with your therapist. Your entries stay on your phone.">
+  <link rel="canonical" href="https://equanim.io/">
+  <meta name="theme-color" content="#f4f4f6">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Equanim">
+  <meta property="og:url" content="https://equanim.io/">
+  <meta property="og:title" content="Equanim — Mood journal & medication reminders">
+  <meta property="og:description" content="Check in with one tap, never miss a dose, and share a clear report with your therapist. Private by design: your entries stay on your phone.">
+  <meta property="og:image" content="https://equanim.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Equanim app on a phone with the tagline Mood journal and medication reminders">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/plus_jakarta_sans.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://equanim.io/#organization",
+        "name": "Equanim",
+        "url": "https://equanim.io/",
+        "logo": "https://equanim.io/assets/icon-256.png",
+        "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "support@equanim.io" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://equanim.io/#website",
+        "name": "Equanim",
+        "url": "https://equanim.io/",
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Equanim",
+        "operatingSystem": "Android 8.0+",
+        "applicationCategory": "HealthApplication",
+        "description": "A calm, private mood journal with one-tap check-ins, medication reminders, habits, breathing exercises and a PDF report for your therapist.",
+        "publisher": { "@id": "https://equanim.io/#organization" },
+        "offers": [
+          { "@type": "Offer", "name": "Monthly", "price": "4.99", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "Lifetime", "price": "19.99", "priceCurrency": "USD" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-<main>
-  <h1>Equanim</h1>
-  <div class="mark"></div>
-  <p>A calm, private mood and wellbeing journal for Android.</p>
-  <p>Check in with one tap, keep track of medications and small habits, and create a report to share with your therapist. Your entries stay on your phone — no account, no ads, no tracking.</p>
-  <div class="card">
-    <p><strong>Equanim is not a medical device</strong> and does not diagnose, treat, cure, or prevent any medical condition. If you are in danger, call your local emergency number.</p>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon-256.png" alt="" width="36" height="36">Equanim</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#pricing">Pricing</a>
+      <a href="/compare/">Compare</a>
+      <a href="/guides/">Guides</a>
+      <a href="/faq/">FAQ</a>
+    </nav>
+    <span class="btn header-cta soon" data-play="header" data-live-text="Get the app">Coming soon</span>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Mobile">
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#pricing">Pricing</a>
+        <a href="/compare/">Compare</a>
+        <a href="/guides/">Guides</a>
+        <a href="/faq/">FAQ</a>
+      </nav>
+    </details>
   </div>
-  <footer>
-    <p><a href="/privacy/">Privacy policy</a> · <a href="mailto:support@equanim.io">support@equanim.io</a></p>
-  </footer>
+</header>
+
+<main>
+
+  <!-- Первый экран -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Mood journal for Android</p>
+        <h1>Track your mood. <span class="mark">Never miss</span> your meds.</h1>
+        <p class="lead">A calm, private journal for the days when everything feels like too much. One tap to check in, exact reminders for every dose, and a clear report for your therapist.</p>
+        <div class="cta-row">
+          <span class="btn soon" data-play="home_hero"><span class="dot"></span>Coming soon to Google Play</span>
+          <a class="btn ghost" href="#features">See how it works</a>
+        </div>
+        <p class="cta-note">Android 8.0 and newer · Free for 3 days · No account needed</p>
+      </div>
+      <div class="hero-phones">
+        <div class="phone"><img src="/assets/screens/01-checkin.webp" width="1080" height="2424" alt="Equanim check-in screen asking How are you? with a mood slider and a Save button"></div>
+        <div class="phone"><img src="/assets/screens/02-dashboard.webp" width="1080" height="2424" alt="Equanim dashboard with a week of mood history, stress and sleep charts and a habit streak"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Короткие факты -->
+  <section class="facts" aria-label="At a glance">
+    <div class="wrap">
+      <ul>
+        <li><strong>One tap</strong>to log how you feel, even from your home screen</li>
+        <li><strong>Exact reminders</strong>for every medication dose</li>
+        <li><strong>On your phone</strong>no account, no ads, no tracking</li>
+        <li><strong>Missed a few days?</strong>That's okay. Pick up where you left off</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Функции -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What you can do</p>
+        <h2>Less typing. More noticing.</h2>
+        <p>Equanim asks for as little as possible, so you can keep a journal on good days and hard days alike.</p>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">Check-ins</span>
+          <h2>Check in with one tap.</h2>
+          <p>Pick how you feel and you're done. Add stress, sleep, appetite or activity if you want to, or create your own marks.</p>
+          <ul>
+            <li>A home screen widget for a check-in without opening the app</li>
+            <li>Short text notes, or a voice note when typing is too much</li>
+            <li>Missed days don't break anything, and there's no guilt for skipping</li>
+          </ul>
+        </div>
+        <div class="feature-media lime">
+          <div class="phone"><img src="/assets/screens/01-checkin.webp" width="1080" height="2424" loading="lazy" alt="Mood check-in card with a slider from min to max and a Note button"></div>
+        </div>
+      </div>
+
+      <div class="feature flip">
+        <div>
+          <span class="tag">Medications</span>
+          <h2>Reminders for every dose.</h2>
+          <p>Add your medications and times once. Equanim uses exact alarms, so reminders arrive on time, and you can mark a dose as taken or skipped right from the notification.</p>
+          <ul>
+            <li>Today's schedule at a glance</li>
+            <li>A history of taken and skipped doses</li>
+            <li>Reminders keep working without a subscription</li>
+          </ul>
+        </div>
+        <div class="feature-media">
+          <div class="phone"><img src="/assets/screens/03-meds.webp" width="1080" height="2424" loading="lazy" alt="Medications screen with today's schedule and Taken and Skip buttons for each dose"></div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">Insights &amp; reports</span>
+          <h2>A clear report for your therapist.</h2>
+          <p>See your week at a glance and notice patterns in your own entries. Before an appointment, create a PDF summary or a CSV file and share it the way you choose.</p>
+          <ul>
+            <li>Weekly and monthly charts of mood, stress, sleep and habits</li>
+            <li>Pick the period and what goes into the report</li>
+            <li>Nothing is sent anywhere until you share it</li>
+          </ul>
+        </div>
+        <div class="feature-media lime">
+          <div class="phone"><img src="/assets/screens/06-export.webp" width="1080" height="2424" loading="lazy" alt="Statistics and export screen with 30-day averages and an Export PDF report button"></div>
+        </div>
+      </div>
+
+      <div class="feature flip">
+        <div>
+          <span class="tag">Calm &amp; focus</span>
+          <h2>Take a minute to breathe.</h2>
+          <p>Three calm breathing rhythms, guided step by step. When you need to get one thing done, a simple focus timer lets you pick a task and a time, and pause whenever you need.</p>
+        </div>
+        <div class="feature-media">
+          <div class="phone"><img src="/assets/screens/07-breathing.webp" width="1080" height="2424" loading="lazy" alt="Guided breathing screen with a calm 4-4 rhythm and an Exhale circle"></div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">Habits</span>
+          <h2>Small steps, every day.</h2>
+          <p>Walks, water, reading, a few minutes of breathing. Add the small things that matter to you, set a gentle reminder, and see them next to your mood.</p>
+        </div>
+        <div class="feature-media lime">
+          <div class="phone"><img src="/assets/screens/04-habits.webp" width="1080" height="2424" loading="lazy" alt="Habits screen with a list of daily habits and check marks"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Приватность -->
+  <section class="section" id="privacy" style="padding-top: 0;">
+    <div class="wrap">
+      <div class="privacy-band">
+        <p class="eyebrow" style="color:#a0a0ab;">Private by design</p>
+        <h2>Your data stays <span>on your phone.</span></h2>
+        <p class="lead">Equanim has no accounts and no servers with your entries. We can't read your journal, and neither can advertisers.</p>
+        <div class="grid-3">
+          <div class="card">
+            <h3>No account, no sign-up</h3>
+            <p>Open the app and start. There is nothing to register and no password to remember.</p>
+          </div>
+          <div class="card">
+            <h3>No ads, no tracking</h3>
+            <p>No advertising and no analytics tools. Your mood is not a product.</p>
+          </div>
+          <div class="card">
+            <h3>You stay in control</h3>
+            <p>Lock the app with your fingerprint or phone PIN. Back up, export or delete everything at any time.</p>
+          </div>
+        </div>
+        <p style="margin: 32px 0 0;"><a href="/privacy/">Read the privacy policy →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Цены -->
+  <section class="section" id="pricing" style="padding-top: 24px;">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Pricing</p>
+        <h2>Simple pricing. Try it free.</h2>
+        <p>Every plan includes all features. Prices in US dollars; Google Play shows the price for your country.</p>
+      </div>
+      <div class="pricing">
+        <div class="price">
+          <h3>Free trial</h3>
+          <div class="amount">3 days</div>
+          <div class="per">free for new subscribers</div>
+          <ul>
+            <li>Everything in Equanim</li>
+            <li>Cancel in Google Play before it ends and you won't be charged</li>
+          </ul>
+        </div>
+        <div class="price">
+          <h3>Monthly</h3>
+          <div class="amount">$4.99</div>
+          <div class="per">per month after the trial</div>
+          <ul>
+            <li>All features</li>
+            <li>Cancel any time in Google Play</li>
+          </ul>
+        </div>
+        <div class="price best">
+          <span class="badge">Pay once</span>
+          <h3>Lifetime</h3>
+          <div class="amount">$19.99</div>
+          <div class="per">one payment, no subscription</div>
+          <ul>
+            <li>All features, forever</li>
+            <li>No renewals to keep track of</li>
+          </ul>
+        </div>
+      </div>
+      <div class="free-list">
+        <h3>Always available, even without a purchase</h3>
+        <p>You can always view your past entries and charts, receive medication reminders, open Get help, and back up or export your data. Your journal is never held hostage.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Важное -->
+  <section class="wrap" aria-label="Important">
+    <div class="notice">
+      <p><strong>Equanim is a mood and wellbeing journal, not a medical device.</strong> It does not diagnose, treat, cure, or prevent any medical condition. Always ask a doctor or other qualified health professional for medical advice.</p>
+      <p>If you are in danger or might act on thoughts of harming yourself, call your local emergency number now. In the US, you can call or text 988. <a href="/faq/#crisis">More ways to get help</a></p>
+    </div>
+  </section>
+
+  <!-- Финальный призыв -->
+  <section class="final">
+    <div class="wrap">
+      <img src="/assets/icon-256.png" alt="" width="88" height="88">
+      <h2>A little check-in goes a long way.</h2>
+      <p>Start with one tap today. Equanim will keep the rest.</p>
+      <div class="cta-row">
+        <span class="btn soon" data-play="home_final"><span class="dot"></span>Coming soon to Google Play</span>
+      </div>
+      <p class="cta-note" data-soon-only>Questions? Write to <a href="mailto:support@equanim.io">support@equanim.io</a></p>
+    </div>
+  </section>
+
 </main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><img src="/assets/icon-256.png" alt="" width="36" height="36">Equanim</a>
+        <p class="muted" style="margin-top: 14px;">A calm, private mood journal with medication reminders. For Android.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/compare/">Compare</a></li>
+          <li><a href="/guides/">Guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="mailto:support@equanim.io">support@equanim.io</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="small">Equanim is not a medical device and does not provide medical advice. In an emergency, call your local emergency number. Google Play is a trademark of Google LLC. © 2026 Equanim</p>
+  </div>
+</footer>
+
+<script src="/assets/site.js"></script>
 </body>
 </html>
